@@ -1,0 +1,6 @@
+{
+  "name": "Multiplayer Housie",
+  "description": "A real-time multiplayer Housie (Tambola) game featuring room lobbies, ticket generation, an automated dealer, and secure prize claim validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
